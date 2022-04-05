@@ -1,11 +1,12 @@
 ## Main - page
+![Frame 1](https://user-images.githubusercontent.com/87491901/161692960-1584f63a-8081-4047-8557-117529a76de7.png)
 
-![Frame 1.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/985496b7-34fd-45ba-aa9c-aa5c6747c7e9/Frame_1.png)
 
 ## Sub-page 개발자 인터뷰 질문 & 답 게시글
 
-![Frame 2.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e918b96e-af4c-43a4-8cca-f601e90ce3d5/Frame_2.png)
+
 
 ## Sign-Up Page회원가입
+![Frame 2](https://user-images.githubusercontent.com/87491901/161692994-8a664be2-da77-4183-8336-983650304ce2.png)
 
-![Frame 3.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5bb43bae-e844-4e6c-983a-7da8586e048a/Frame_3.png)
+![Frame 3](https://user-images.githubusercontent.com/87491901/161693058-5e9fa488-aad1-421f-b71d-94e05a51026c.png)
