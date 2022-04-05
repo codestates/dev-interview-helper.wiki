@@ -1,5 +1,5 @@
 ## Logo
-![Frame 2](https://user-images.githubusercontent.com/87491901/161724747-0471411a-b6d0-4ba9-96cf-4017f18f1dc5.png)
+
 
 ***
 
