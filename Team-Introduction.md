@@ -7,7 +7,7 @@
 <div markdown="1">
 
 - **Basic**
-    - 아이디어 기획프로젝트 전체적인 흐름 및 태스크 관리
+    - 태스크 관리
     - 전체적인 앱 디자인 및 figma 
 - **Front**
     - main-page 디자인
@@ -24,10 +24,10 @@
 <div markdown="1">
 
 - **Basic**
-    - 아이디어 기획프로젝트 전체적인 흐름 및 태스크 관리
-    - 전체적인 앱 디자인 및 figma 
-- **Front**
-    - main-page 디자인
+    - 
+- **Back**
+    - 
+
 
 </div>
 </details>
@@ -41,10 +41,9 @@
 <div markdown="1">
 
 - **Basic**
-    - 아이디어 기획프로젝트 전체적인 흐름 및 태스크 관리
-    - 전체적인 앱 디자인 및 figma 
-- **Front**
-    - main-page 디자인
+    - 
+- **Back**
+    - 
 
 </div>
 </details>
@@ -58,10 +57,9 @@
 <div markdown="1">
 
 - **Basic**
-    - 아이디어 기획프로젝트 전체적인 흐름 및 태스크 관리
+    - 아이디어 기획프로젝트 전체적인 흐름 
     - 전체적인 앱 디자인 및 figma 
 - **Front**
     - main-page 디자인
-
 </div>
 </details>
