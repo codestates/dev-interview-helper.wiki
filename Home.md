@@ -1,6 +1,6 @@
 ## Logo
-![Frame 2](https://user-images.githubusercontent.com/87491901/161727978-aaaafc4d-f84c-4625-addc-9bad4bed33ca.png)
 
+![logo2](https://user-images.githubusercontent.com/87491901/161734951-ee03c205-bd81-4bbd-b174-5302213fc70a.png)
 
 ***
 
