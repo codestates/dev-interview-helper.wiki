@@ -1,7 +1,7 @@
 ### [HOME](https://github.com/codestates/dev-interview-helper/wiki)
 
 ### TEAM
-* [**Team Introduction**]
+* [**Team Introduction**](https://github.com/codestates/dev-interview-helper/wiki/Team-Introduction)
 * [**Team Rule**](https://github.com/codestates/dev-interview-helper/wiki/Team-Rule)
 * [**Worklog**](https://github.com/codestates/dev-interview-helper/wiki/Whorklog)
 
