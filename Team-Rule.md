@@ -22,6 +22,10 @@ ex)git commit -m "feat) 로그인 기능"
 5. 팀장이 pull Request 확인 후, merge 하며 충돌 제거 
 6. 완성된 기능인 feature 브렌치는 확인 후 삭제
 
+***
+
+## code Style 
+
 ## prettier 규칙
 
 ```jsx
@@ -51,8 +55,7 @@ module.exports = {
  npm i eslint-plugin-react -D
  npm i eslint-plugin-react-hooks -D
 ```
-## code Style 
-### prettuer
+
 ```
 {
   //기본 포멧팅 설정
@@ -67,6 +70,11 @@ module.exports = {
   "editor.formatOnSave": false,
 }
 ```
+
+
+***
+
+
 ## PR 형식
 코드 컨벤션을 잘 지켜주세요. 컨벤션 오류로 인한 불필요한 코멘트는 시간 낭비이기 때문에 지양하는 것이 좋습니다.
 
@@ -93,6 +101,10 @@ ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
 
 ### 테스트 결과
 ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 동작해야 합니다. 결과물에 대한 스크린샷, GIF, 혹은 라이브 데모가 가능하도록 샘플API를 첨부할 수도 있습니다.
+
+
+***
+
 
 ## Issue 형식
 ### Issue 제목
