@@ -1,8 +1,9 @@
 ## Logo
 
-![logo2](https://user-images.githubusercontent.com/87491901/161734951-ee03c205-bd81-4bbd-b174-5302213fc70a.png)
+![devlogo](https://user-images.githubusercontent.com/87491901/162045736-c7c33a65-5d53-4dc8-a500-049c381675f3.png)
 
 ***
+
 
 ## About
 
