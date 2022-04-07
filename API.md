@@ -13,9 +13,9 @@ POST /user
 
 ```json
 {
-	email: string, (required)
-	username: string, (required)
-	password: string (required)
+	"email": "string", (required)
+	"username": "string", (required)
+	"password": "string" (required)
 }
 ```
 
