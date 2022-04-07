@@ -133,7 +133,7 @@ GET /card?keyword={}
 [
 	{
 		"id": "integer",
-		"user_id": "integer,
+		"user_id": "integer",
 		"question": "string",
 		"answer": "string",
 		"likes":[1,2,3,4]
