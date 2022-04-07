@@ -1,7 +1,7 @@
 ## 지영서
 > **Role** : Team Leader
 > **Position** : FE(Front-End)
-> **Stack** :JavaScript, React, Redux, SCSS, Figma
+> **Stack** : React, Node.js, Axios, Express, Styled-Component, Redux
 <details>
 <summary>Worklog</summary>
 <div markdown="1">
@@ -18,7 +18,7 @@
 ## 오상민
 > **Role** : Team Member
 > **Position** : BE(Back-End)
-> **Stack** : Nodejs,Express,
+> **Stack** : Nodejs, Express, MySQL, Axios, Sequelize, JWT, RDS
 <details>
 <summary>Worklog</summary>
 <div markdown="1">
@@ -35,7 +35,7 @@
 ## 이은주 
 > **Role** : Team Member
 > **Position** : BE(Back-End)
-> **Stack** : Nodejs,Express,
+> **Stack** : Nodejs, Express, MySQL, Axios, Sequelize, JWT, RDS
 <details>
 <summary>Worklog</summary>
 <div markdown="1">
@@ -51,7 +51,7 @@
 ## 최성민
 > **Role** : Team Member
 > **Position** : full stack / FE(Front-End), BE(Back-End)
-> **Stack** : Nodejs,Express, JavaScript, React, Redux, SCSS, Figma
+> **Stack** : React, Node.js, Axios, Express, Styled-Component, Redux, MySQL, Sequelize, JWT, RDS
 <details>
 <summary>Worklog</summary>
 <div markdown="1">
