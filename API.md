@@ -11,7 +11,7 @@ GET /user/cards
 ```json
 [
 	{
-		"id": integer,
+		"id": "integer",
 		"user_id": integer,
 		"question": string,
 		"answer": string,
