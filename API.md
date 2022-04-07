@@ -12,23 +12,23 @@ GET /user/cards
 [
 	{
 		"id": "integer",
-		"user_id": integer,
-		"question": string,
-		"answer": string,
+		"user_id": "integer",
+		"question": "string",
+		"answer": "string",
 		"likes":[1,2,3,4]
 	},
 	{
-		"id": integer,
-		"user_id": integer,
-		"question": string,
-		"answer": string,
+		"id": "integer",
+		"user_id": "integer",
+		"question": "string",
+		"answer": "string",
 		"likes":[1,2,3,4]
 	},
 	{
-		"id": integer,
-		"user_id": integer,
-		"question": string,
-		"answer": string,
+		"id": "integer",
+		"user_id": "integer",
+		"question": "string",
+		"answer": "string",
 		"likes":[1,2,3,4]
 	}
 ]
@@ -99,17 +99,17 @@ GET /cards
 		"likes":[1,2,3,4]
 	},
 	{
-		"id": integer,
-		"user_id": integer,
-		"question": string,
-		"answer": string,
+		"id": "integer",
+		"user_id": "integer",
+		"question": "string",
+		"answer": "string",
 		"likes":[1,2,3,4]
 	},
 	{
-		"id": integer,
-		"user_id": integer,
-		"question": string,
-		"answer": string,
+		"id": "integer",
+		"user_id": "integer",
+		"question": "string",
+		"answer": "string",
 		"likes":[1,2,3,4]
 	},
 	....
@@ -132,24 +132,24 @@ GET /card?keyword={}
 ```json
 [
 	{
-		"id": integer,
-		"user_id": integer,
-		"question": string,
-		"answer": string,
+		"id": "integer",
+		"user_id": "integer,
+		"question": "string",
+		"answer": "string",
 		"likes":[1,2,3,4]
 	},
 	{
-		"id": integer,
-		"user_id": integer,
-		"question": string,
-		"answer": string,
+		"id": "integer",
+		"user_id": "integer",
+		"question": "string",
+		"answer": "string",
 		"likes":[1,2,3,4]
 	},
 	{
-		"id": integer,
-		"user_id": integer,
-		"question": string,
-		"answer": string,
+		"id": "integer",
+		"user_id": "integer",
+		"question": "string",
+		"answer": "string",
 		"likes":[1,2,3,4]
 	},
 	....
@@ -172,8 +172,8 @@ POST /card
 
 ```jsx
 {
-	request : string, (required)
-	answer: string (required)
+	request: "string", (required)
+	answer: "string" (required)
 }
 ```
 
