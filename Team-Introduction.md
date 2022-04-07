@@ -24,7 +24,7 @@
 <div markdown="1">
 
 - **Basic**
-    - API 문서 작성
+    - 
 - **Back**
     - 회원가입, 로그인 구현
 
