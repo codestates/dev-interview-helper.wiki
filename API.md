@@ -1,3 +1,53 @@
+## 회원가입
+
+****Request****
+
+```jsx
+POST /user
+```
+
+클라이언트의 요청 본문엔 다음 내용이 포함되어 있습니다.
+
+- 요청 형식: JSON
+    - MIME 타입: `application/json`
+
+```json
+{
+	email: string, (required)
+	username: string, (required)
+	password: string (required)
+}
+```
+
+### **Response**
+
+- Status Code: 201 (성공적으로 생성했을 시)
+- Status Code: 401 (생성 실패시)
+- Status Code: 500 (서버 에러)
+
+## 로그인
+
+```jsx
+POST /user/login
+```
+
+클라이언트의 요청 본문엔 다음 내용이 포함되어 있습니다.
+
+- 요청 형식: JSON
+    - MIME 타입: `application/json`
+
+```jsx
+{
+	email: string, (required)
+	password: string (required)
+} 
+```
+
+### **Response**
+
+- Status Code: 200 (성공적으로 생성했을 시)
+- Status Code: 401 (생성 실패시)
+- Status Code: 500 (서버 에러)
 ## 회원소유카드 요청
 
 ```jsx
