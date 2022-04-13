@@ -2,7 +2,8 @@
 
 ---
 
-# ![스크린샷 2022-04-14 오전 6.32.27](/Users/ys/Desktop/무제 폴더 3/스크린샷 2022-04-14 오전 6.32.27.png)
+
+<img width="1083" alt="stact" src="https://user-images.githubusercontent.com/87491901/163280923-ae2a9d5a-4f4f-4365-9feb-7461cbbd1227.png">
 
 
 
@@ -13,7 +14,7 @@
 
 
 <img src="https://img.shields.io/badge/Front-axios-blue?style=for-the-badge&logo= Query&logoColor=blue">
-
+>
 <img src="https://img.shields.io/badge/front-react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
 
 <img src="https://img.shields.io/badge/front-ReactQuery-FF4154?style=for-the-badge&logo=React Query&logoColor=white">
