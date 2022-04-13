@@ -1,6 +1,6 @@
 ## 최성민
-> **Role** : Team Member
-> **Position** : full stack / FE(Front-End), BE(Back-End)
+**Role** : Team Member
+**Position** : full stack / FE(Front-End), BE(Back-End)
 > **Stack**
 >  
 > **Stack**
