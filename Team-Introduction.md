@@ -11,11 +11,8 @@
 <summary>Worklog</summary>
 <div markdown="1">
 
-- **Basic**
-    - 아이디어 기획프로젝트 전체적인 흐름 
-    - 전체적인 앱 디자인 및 figma 
-- **Front**
-    - main-page 디자인
+
+- 프로젝트 아이디어 및 전반적인 기획 설계 주도
 </div>
 </details>
 
@@ -37,7 +34,7 @@
 - **Basic**
     - 
 - **Back**
-    - 
+    - router 구축 및 관리
 
 </div>
 </details>
@@ -59,7 +56,9 @@
 - **Basic**
     - 
 - **Back**
-    - 회원가입, 로그인 구현
+    - 배포환경 구축 및 관리
+    - 서버 초기 설정
+    - database 구축 및 관리
 
 
 </div>
@@ -81,9 +80,10 @@
 
 - **Basic**
     - 태스크 관리
-    - 전체적인 앱 디자인 및 figma 
+    - Figma를 활용한 MockUp, WireFrame
 - **Front**
-    - main-page 디자인
+    - mfooter 구현
+    - header 구현
 
 </div>
 </details>
