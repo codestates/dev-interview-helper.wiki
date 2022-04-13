@@ -3,8 +3,6 @@
 ![devlogo](https://user-images.githubusercontent.com/87491901/162045736-c7c33a65-5d53-4dc8-a500-049c381675f3.png)
 
 
-***
-
 
 
 # About
@@ -12,7 +10,7 @@
 🌟 멋쟁이 개발자들이 자유롭게 지식을 공유하는 공간, Dev_Asisstant_
 
 
----
+--
 
 
 * 개발 관련 지식, 면접에 관련된 자료가 모여있어 원하는 자료를 쉽게 찾을 수 있습니다.
