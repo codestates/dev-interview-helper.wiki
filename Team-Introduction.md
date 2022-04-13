@@ -2,6 +2,7 @@
 > **Role** : Team Member
 > **Position** : full stack / FE(Front-End), BE(Back-End)
 > **Stack**. 
+  
 <img src="https://img.shields.io/badge/axios-blue?style=for-the-badge&logo= Query&logoColor=blue"><img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><img src="https://img.shields.io/badge/ReactQuery-FF4154?style=for-the-badge&logo=React Query&logoColor=white"><img src="https://img.shields.io/badge/REDUX-764ABC?style=for-the-badge&logo=Redux&logoColor=white"><img src="https://img.shields.io/badge/styled components-hotpink?style=for-the-badge&logo=styled-components&logoColor=white"><img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"><img src="https://img.shields.io/badge/front-javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 <details>
 <summary>Worklog</summary>
