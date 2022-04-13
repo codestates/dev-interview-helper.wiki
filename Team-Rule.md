@@ -140,10 +140,12 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 - 그룹: `client`, `server`
 - 긴급도: `High`, `Middle`, `Low`
 
-변수 이름 - Camel-case
-clientLogin
-파일 & 생성자 이름 - Pascal-case
-ClientSide
-node & npm 버전 통일
-Node v12.18.2
-NPM v6.14.5
+### 변수 이름 - Camel-case
+ex)clientLogin
+
+### 파일 & 생성자 이름 - Pascal-case
+ex) ClientSide
+
+###node & npm 버전 통일
+- Node v12.18.2
+- NPM v6.14.5
