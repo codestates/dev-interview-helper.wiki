@@ -22,7 +22,7 @@
 > **Position** : BE(Back-End)
 > **Stack**
   
-><img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON Web Tokens&logoColor=white"><img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"><img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"><img src="https://img.shields.io/badge/Express-black?style=for-the-badge&logo=Express&logoColor=white"><img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white"><img src="https://img.shields.io/badge/amazonaws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
+><img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON Web Tokens&logoColor=white">,<img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white">,<img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">,<img src="https://img.shields.io/badge/Express-black?style=for-the-badge&logo=Express&logoColor=white"><img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white"><img src="https://img.shields.io/badge/amazonaws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
 
 ## 
 <details>
