@@ -1,5 +1,6 @@
 ## 최성민
 > **Role** : Team Member
+>
 > **Position** : full stack / FE(Front-End), BE(Back-End)
   
 > **Stack**
@@ -21,6 +22,7 @@
 
 ## 이은주 
 > **Role** : Team Member
+>
 > **Position** : BE(Back-End)
 
 > **Stack**
@@ -43,6 +45,7 @@
 
 ## 오상민
 > **Role** : Team Member
+>
 > **Position** : BE(Back-End)
 
 
@@ -64,6 +67,7 @@
 
 ## 지영서
 > **Role** : Team Leader
+>
 > **Position** : FE(Front-End)
 
 
