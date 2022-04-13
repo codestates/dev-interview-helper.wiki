@@ -13,6 +13,10 @@
 
 
 - 프로젝트 아이디어 및 전반적인 기획 설계 주도
+- 프론트 및 백엔드, 전반적인 기능 구현 및 수정 담당
+  - 카드 추가, 선택, 학습하기, 카드 좋아요 클릭, 공유하기, 마이페이지 수정 기능 등 구현 
+  - 서버 초기 설정 
+- main-page, card form,  study page 등 디자인 
 </div>
 </details>
 
@@ -31,10 +35,9 @@
 <summary>Worklog</summary>
 <div markdown="1">
 
-- **Basic**
-    - 
-- **Back**
-    - router 구축 및 관리
+- 서버 초기 설정
+- 프론트 요청에 따른 기능 구현 및 관리
+- router 구축 및 관리
 
 </div>
 </details>
@@ -53,12 +56,9 @@
 <summary>Worklog</summary>
 <div markdown="1">
 
-- **Basic**
-    - 
-- **Back**
-    - 배포환경 구축 및 관리
-    - 서버 초기 설정
-    - database 구축 및 관리
+- 서버 초기 설정
+- 배포환경 구축 및 관리
+- database 구축 및 관리
 
 
 </div>
@@ -78,12 +78,10 @@
 <summary>Worklog</summary>
 <div markdown="1">
 
-- **Basic**
-    - 태스크 관리
-    - Figma를 활용한 MockUp, WireFrame
-- **Front**
-    - mfooter 구현
-    - header 구현
+
+- Figma를 활용한 MockUp, WireFrame
+- footer, header, myPpge 유저 관련 기능 등 구현
+- 반응형 다지인 수정
 
 </div>
 </details>
