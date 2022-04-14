@@ -1,6 +1,6 @@
 # STACK
 
----
+
 
 
 <img width="832" alt="st" src="https://user-images.githubusercontent.com/87491901/163302672-9dc35644-1281-488a-8e47-03ad30bc91aa.png">
@@ -29,7 +29,7 @@
 
 ## BACK
 
----
+
 
 * <img src="https://img.shields.io/badge/back-JWT-black?style=for-the-badge&logo=JSON Web Tokens&logoColor=white">
 
@@ -45,7 +45,6 @@
 
 ## COMMON
 
----
 
 * <img src="https://img.shields.io/badge/common-github-181717?style=for-the-badge&logo=github&logoColor=white">
 
