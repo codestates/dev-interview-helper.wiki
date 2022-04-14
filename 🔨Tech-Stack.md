@@ -4,6 +4,7 @@
 
 
 ## FRONT
+<img width="832" alt="st" src="https://user-images.githubusercontent.com/87491901/163302672-9dc35644-1281-488a-8e47-03ad30bc91aa.png">
 
 ---
 
@@ -23,7 +24,6 @@
 
 * <img src="https://img.shields.io/badge/front-javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 
-* <img src="https://img.shields.io/badge/front-Figma-764ABC?style=for-the-badge&logo=figma&logoColor=white">
 
 * <img src="https://img.shields.io/badge/front-React Router-CA4245?style=for-the-badge&logo=React Router&logoColor=white">
 
