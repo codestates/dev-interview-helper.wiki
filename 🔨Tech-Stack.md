@@ -13,7 +13,11 @@
 
 
 <img src="https://img.shields.io/badge/front-react-61DAFB?style=for-the-badge&logo=react&logoColor=black">  
-<img src="https://img.shields.io/badge/front-ReactQuery-FF4154?style=for-the-badge&logo=React Query&logoColor=white">  
+
+
+<img src="https://img.shields.io/badge/front-ReactQuery-FF4154?style=for-the-badge&logo=React Query&logoColor=white">    
+
+
 <img src="https://img.shields.io/badge/front-REDUX-764ABC?style=for-the-badge&logo=Redux&logoColor=white">  
 <img src="https://img.shields.io/badge/front-styled components-hotpink?style=for-the-badge&logo=styled-components&logoColor=white">  
 <img src="https://img.shields.io/badge/front-css-1572B6?style=for-the-badge&logo=css3&logoColor=white">  
