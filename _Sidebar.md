@@ -7,7 +7,7 @@
 
 ### PLAN
 
-* [**🔨Tech Stack**]()
+* [**🔨Tech Stack**](https://github.com/codestates/dev-interview-helper/wiki/%F0%9F%94%A8Tech-Stack)
 * [**Requirements**](https://github.com/codestates/dev-interview-helper/wiki/Requirements)
 * [**DB schema**](https://github.com/codestates/dev-interview-helper/wiki/DB-schema)
 * [**Wireframe**](https://github.com/codestates/dev-interview-helper/wiki/Wireframe)
