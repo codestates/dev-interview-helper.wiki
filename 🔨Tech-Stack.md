@@ -3,10 +3,6 @@
 ---
 
 
-<img width="1083" alt="stact" src="https://user-images.githubusercontent.com/87491901/163280923-ae2a9d5a-4f4f-4365-9feb-7461cbbd1227.png">
-
-
-
 ## FRONT
 
 ---
