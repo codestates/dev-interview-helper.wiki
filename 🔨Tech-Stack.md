@@ -25,6 +25,8 @@
 
 * <img src="https://img.shields.io/badge/front-Figma-764ABC?style=for-the-badge&logo=figma&logoColor=white">
 
+* <img src="https://img.shields.io/badge/front-React Router-CA4245?style=for-the-badge&logo=React Router&logoColor=white">
+
 ## BACK
 
 ---
