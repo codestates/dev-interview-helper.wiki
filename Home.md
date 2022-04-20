@@ -1,22 +1,5 @@
-# Logo : Dev_Asisstant
-
-![devlogo](https://user-images.githubusercontent.com/87491901/162045736-c7c33a65-5d53-4dc8-a500-049c381675f3.png)
-
-
+# Logo : Happy_Deving
+![happylogo3](https://user-images.githubusercontent.com/87491901/164153280-25e42793-8c52-4ae2-a938-95b7653549fc.png)
 
 
 # About
-
-🌟 멋쟁이 개발자들이 자유롭게 지식을 공유하는 공간, Dev_Asisstant_
-
-
-* 개발 관련 지식, 면접에 관련된 자료가 모여있어 원하는 자료를 쉽게 찾을 수 있습니다.
-
-* 다른 개발자가 제출한 문제를 선택하여 학습 공간에 담아 학습 할 수 있습니다.
-
-* 마이페이지에서 자신이 작성한 면접 질문과 답을 모아서 정리 할 수 있습니다.
-
-* 자신의 지식을 문제로 출제하여 다른 개발자와 공유 할 수 있습니다.
-
-* 좋아요 버튼을 누르는 기능을 통해 다른 개발자들에게 가장 도움이 된 자료가 무엇인지 쉽게 알 수 있습니다.
-
